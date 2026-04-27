@@ -1,0 +1,208 @@
+/* ================================
+   Skills Section — Responsive Rebuild
+   Clean, minimal, fully responsive
+=================================== */
+
+/* ---------- Base Section ---------- */
+.skills {
+  width: 100%;
+  padding: 5rem 2rem;
+  background: transparent;
+}
+
+.skills__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ---------- Header ---------- */
+.skills__header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.skills__subtitle {
+  display: inline-block;
+  padding: 0.4rem 1.2rem;
+  font-size: 1.1rem;
+  color: #22c55e;
+  background: rgba(34, 197, 94, 0.1);
+  border: 1px solid rgba(34, 197, 94, 0.25);
+  border-radius: 18px;
+}
+
+.skills__title {
+  margin-top: 1rem;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #f1f5f9;
+}
+
+.skills__intro {
+  max-width: 640px;
+  margin: 1rem auto 0;
+  color: #cbd5e1;
+  font-size: 1.15rem;
+}
+
+/* ---------- Skills Grid ---------- */
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.skills__card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  border-radius: 18px;
+  background: #181c24;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: 0.35s ease;
+}
+
+.skills__card:hover {
+  transform: translateY(-6px);
+  background: rgba(120, 178, 255, 0.12);
+  box-shadow: 0 12px 30px rgba(120, 178, 255, 0.15);
+}
+
+.skills__icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 14px;
+  background: #0e1017d9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #8bacf4;
+  font-size: 2rem;
+  transition: 0.35s ease;
+}
+
+.skills__card:hover .skills__icon {
+  transform: scale(1.1) rotate(6deg);
+}
+
+.skills__content {
+  flex: 1;
+}
+
+.skills__name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #f1f5f9;
+}
+
+/* ---------- Other Skills ---------- */
+.skills__other {
+  margin-top: 4rem;
+  text-align: center;
+  padding: 2rem;
+}
+
+.skills__other-title {
+  font-size: 2rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, #0b648a, #7d4af6);
+  -webkit-background-clip: text;
+  color: transparent;
+  margin-bottom: 2rem;
+}
+
+.skills__other-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.skills__other-item {
+  padding: 0.7rem 1.4rem;
+  border-radius: 16px;
+  background: #181c24;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #cbd5e1;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.skills__other-item:hover {
+  transform: translateY(-4px);
+  background: rgba(120, 178, 255, 0.12);
+}
+
+/* ============================================================
+   RESPONSIVE BEHAVIOR — BUILT FROM SCRATCH
+============================================================ */
+
+/* ---------- Tablets (<= 768px) ---------- */
+@media (max-width: 768px) {
+  .skills {
+    padding: 4rem 1.5rem;
+  }
+
+  .skills__title {
+    font-size: 2.4rem;
+  }
+
+  .skills__card {
+    padding: 1.2rem;
+    gap: 1rem;
+  }
+
+  .skills__icon {
+    width: 52px;
+    height: 52px;
+    font-size: 1.6rem;
+  }
+
+  .skills__other {
+    padding: 1.5rem;
+  }
+}
+
+/* ---------- Mobile (<= 480px) ---------- */
+@media (max-width: 480px) {
+  .skills {
+    padding: 3.5rem 1.2rem;
+  }
+
+  .skills__title {
+    font-size: 2rem;
+  }
+
+  .skills__intro {
+    font-size: 1rem;
+  }
+
+  .skills__grid {
+    gap: 1.2rem;
+  }
+
+  .skills__card {
+    flex-direction: row;
+  }
+
+  .skills__icon {
+    width: 48px;
+    height: 48px;
+    font-size: 1.5rem;
+  }
+}
+/* Force left/right spacing on smaller screens */
+@media (max-width: 768px) {
+  .skills__container {
+    padding: 0 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .skills__container {
+    padding: 0 1.2rem;
+  }
+}
